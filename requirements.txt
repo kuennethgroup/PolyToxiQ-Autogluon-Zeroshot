@@ -1,0 +1,9 @@
+streamlit>=1.37.0
+sentence-transformers==2.7.0
+plotly>=5.22.0
+numpy>=1.26.0
+matplotlib>=3.8.4
+scikit-learn>=1.5.0
+rdkit-pypi
+psmiles@git+https://github.com/kuennethgroup/psmiles
+streamlit-ketcher
